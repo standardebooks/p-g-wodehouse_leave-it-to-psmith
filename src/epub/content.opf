@@ -84,6 +84,7 @@
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Jim Adcock</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Adcock, Jim</meta>
+		<meta property="schema:alternateName" refines="#transcriber-2">James Adcock</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
 		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
